@@ -1,0 +1,74 @@
+Model: Logistic Regression
+
+Mean Accuracy: 97.14% (plus or minus 3.50%)
+dispt_fed_49.txt,Madison
+dispt_fed_50.txt,Madison
+dispt_fed_51.txt,Madison
+dispt_fed_52.txt,Madison
+dispt_fed_53.txt,Madison
+dispt_fed_54.txt,Madison
+dispt_fed_55.txt,Hamilton
+dispt_fed_56.txt,Madison
+dispt_fed_57.txt,Madison
+dispt_fed_62.txt,Madison
+dispt_fed_63.txt,Madison
+
+Disputed Papers Probability Breakdown: 
+        filename  Hamilton   Jay  Madison prediction
+dispt_fed_49.txt     0.169 0.004    0.827    Madison
+dispt_fed_50.txt     0.166 0.012    0.823    Madison
+dispt_fed_51.txt     0.001 0.001    0.999    Madison
+dispt_fed_52.txt     0.013 0.004    0.984    Madison
+dispt_fed_53.txt     0.002 0.002    0.996    Madison
+dispt_fed_54.txt     0.014 0.003    0.983    Madison
+dispt_fed_55.txt     0.918 0.005    0.077   Hamilton
+dispt_fed_56.txt     0.084 0.006    0.910    Madison
+dispt_fed_57.txt     0.007 0.002    0.992    Madison
+dispt_fed_62.txt     0.024 0.002    0.974    Madison
+dispt_fed_63.txt     0.019 0.005    0.976    Madison
+
+Co-Authored (HM) Papers Probability Breakdown: 
+     filename  Hamilton   Jay  Madison
+HM_fed_18.txt     0.003 0.005    0.992
+HM_fed_19.txt     0.051 0.003    0.946
+HM_fed_20.txt     0.032 0.041    0.928
+
+
+
+Model: Support Vector Machine 
+
+Mean Accuracy: 94.29% (plus or minus 5.35%)
+
+dispt_fed_49.txt,Madison
+dispt_fed_50.txt,Madison
+dispt_fed_51.txt,Madison
+dispt_fed_52.txt,Madison
+dispt_fed_53.txt,Madison
+dispt_fed_54.txt,Madison
+dispt_fed_55.txt,Hamilton
+dispt_fed_56.txt,Madison
+dispt_fed_57.txt,Madison
+dispt_fed_62.txt,Madison
+dispt_fed_63.txt,Madison
+
+Disputed Papers Probability Breakdown: 
+        filename  Hamilton   Jay  Madison SVM_prediction
+dispt_fed_49.txt     0.100 0.019    0.881        Madison
+dispt_fed_50.txt     0.096 0.020    0.884        Madison
+dispt_fed_51.txt     0.029 0.021    0.950        Madison
+dispt_fed_52.txt     0.039 0.021    0.940        Madison
+dispt_fed_53.txt     0.031 0.022    0.948        Madison
+dispt_fed_54.txt     0.045 0.021    0.934        Madison
+dispt_fed_55.txt     0.923 0.018    0.059       Hamilton
+dispt_fed_56.txt     0.088 0.020    0.892        Madison
+dispt_fed_57.txt     0.049 0.021    0.930        Madison
+dispt_fed_62.txt     0.056 0.020    0.924        Madison
+dispt_fed_63.txt     0.040 0.021    0.939        Madison
+
+Co-Authored (HM) Papers Probability Breakdown: 
+     filename  Hamilton   Jay  Madison
+HM_fed_18.txt     0.031 0.022    0.947
+HM_fed_19.txt     0.079 0.019    0.902
+HM_fed_20.txt     0.041 0.025    0.933
+
+
